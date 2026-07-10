@@ -1,2 +1,2 @@
-# dotfiles-are-blue
+# bluedotfiles
 my Nix os dotfiles
